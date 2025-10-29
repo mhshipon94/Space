@@ -1,17 +1,10 @@
 
-
-@font-face {
-  font-family: 'MyFont';
-  src: url('/myfont/SPACE\ JAEGER.otf') format('opentype');
-  font-weight: normal;
-  font-style: italic;
-}
-
 body{
-    background-image: url("/image/space\ sun\ GIF.gif");
-    background-size: cover;
+    
     text-align: center;
-   
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: bold;
+    margin: 0;
 }
 
 .ha{
@@ -19,6 +12,27 @@ body{
 }
 
 .btn1{
-padding: 10px;
+    font-family: inherit;
+    font-weight: bold;
+    font-size: 20px;
+    padding: 8px 8px;
+    border: none;
+    background: #F6E7CB;
+}
 
+#spa{
+    margin: 0 auto;
+    background-image: url("/Space/image/space\ sun\ GIF.gif");
+    background-size: cover;
+     background-repeat: no-repeat;
+     padding: 10px 0 30px 0;
+
+}
+.underline{
+    border-bottom: 1px solid white;
+}
+.l{
+    color:#bf936a;
+    font-weight: bold;
+    font-size: 20px;
 }
