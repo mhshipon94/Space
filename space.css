@@ -1,0 +1,24 @@
+
+
+@font-face {
+  font-family: 'MyFont';
+  src: url('/myfont/SPACE\ JAEGER.otf') format('opentype');
+  font-weight: normal;
+  font-style: italic;
+}
+
+body{
+    background-image: url("/image/space\ sun\ GIF.gif");
+    background-size: cover;
+    text-align: center;
+   
+}
+
+.ha{
+    color:#bf936a ;
+}
+
+.btn1{
+padding: 10px;
+
+}
